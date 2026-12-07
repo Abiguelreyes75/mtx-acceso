@@ -1,0 +1,8 @@
+# MTX Music · teléfonos con acceso
+#
+# Un teléfono por renglón:  ID   Nombre   [admin]
+# - El ID es el que muestra la app en la pantalla de acceso (con o sin guiones).
+# - "admin" al final = puede aprobar y quitar accesos desde su propia app.
+# - Para quitarle el acceso a alguien, borra su renglón.
+# - Los renglones que empiezan con # se ignoran.
+
