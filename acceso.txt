@@ -8,3 +8,4 @@
 
 MTX-0518-E051-A1D3  Administrador   admin
 MTX-E9F4-51F8-4CDC  Sammie   hasta:2027-01-07
+MTX-88C3-8CDC-0E6E  Hansopc   hasta:2027-01-07
