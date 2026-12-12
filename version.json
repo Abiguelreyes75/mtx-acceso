@@ -2,5 +2,8 @@
   "ultima": 13,
   "nombre": "1.8.1",
   "minima": 1,
-  "notas": "Efecto de animaciones mejorada "
+  "notas": "Efecto de animaciones mejorada ",
+  "config": {
+    "discord": "1581114918210637976"
+  }
 }
